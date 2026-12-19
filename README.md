@@ -36,3 +36,11 @@ https://raw.githubusercontent.com/laguser/golden-crunch/main/description/03-text
 https://raw.githubusercontent.com/laguser/golden-crunch/main/description/04-install.png
 https://raw.githubusercontent.com/laguser/golden-crunch/main/description/05-compat.png
 ```
+
+## Links
+
+[![Modrinth — isloud](buttons/btn-modrinth.png)](https://modrinth.com/user/isloud)
+
+[![CurseForge — isloud](buttons/btn-curseforge.png)](https://www.curseforge.com/members/isloud/projects)
+
+[![GitHub — laguser](buttons/btn-github.png)](https://github.com/laguser)
